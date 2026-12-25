@@ -30,7 +30,7 @@ document.getElementById("pswrd-button");
 
 
 paswordgenerator.onclick = function() {
-    alert("Password Generator Coming Soon!")
+    alert("Password Generator Coming Soon mofo!")
 };
 //password generator button
 

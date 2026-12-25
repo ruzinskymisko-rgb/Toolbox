@@ -1,6 +1,6 @@
 body {
     font-family: 'Times New Roman', Times, serif;
-    background-color: #121437;
+    background-color: #080918;
     color: rgb(255, 255, 255);
     margin: 0;
 }
@@ -15,7 +15,7 @@ body {
     padding: 5px;
     margin: 20px;
     text-align: center;
-    border: 3px solid #879be6;
+    border: 3px solid #001251;
     width: 139px;
     height: 150px;
     border-radius: 15px;
