@@ -1,14 +1,15 @@
 
-const CACHE_NAME = "my-website-v1";
+const CACHE_NAME = "toolbox-v2";
 
 const FILES = [
     "./",
     "./index.html",
     "./Style.css",
-    "./script.js"
+    "./script.js",
+    "./manifest.json",
+    "./icon.png"
 ];
 
-// Install
 self.addEventListener("install", event => {
     event.waitUntil(
         caches.open(CACHE_NAME).then(cache => {
@@ -19,14 +20,18 @@ self.addEventListener("install", event => {
     self.skipWaiting();
 });
 
-// Activate
 self.addEventListener("activate", event => {
     event.waitUntil(
-        self.clients.claim()
+        caches.keys().then(keys =>
+            Promise.all(
+                keys
+                    .filter(key => key !== CACHE_NAME)
+                    .map(key => caches.delete(key))
+            )
+        ).then(() => self.clients.claim())
     );
 });
 
-// Fetch
 self.addEventListener("fetch", event => {
     event.respondWith(
         caches.match(event.request).then(cached => {
