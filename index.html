@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Toolbox</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="script.js" defer></script>
+
+    <link rel="manifest" href="./manifest.json">
+    <meta name="theme-color"   content="#000000">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>
+            <u>Toolbox</u>
+        </h1>
+    </div>
+    
+    <div class="toolbox">
+        <div class="calculator">
+            <button id="calculator-button">Calculator</button>
+        </div>
+
+        <div class="rng">
+            <button id="rng-button">Random Number Generator</button>
+        </div>
+
+        <div class="converter">
+            <button id="converter-button">Morse Code Converter
+            </button>
+        </div>
+
+        <div class="pswrd-gnrtr">
+            <button id="pswrd-button">Password Generator</button>
+        </div>
+
+        <div class="wrd-cntr">
+            <button id="word-button">Word Counter</button>
+        </div>
+
+        <div class="bnry-cnvrtr">
+            <button id="binary-button">Binary Converter</button>
+        </div>
+
+    </div>
+<script>
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js")
+        .then(() => console.log("Toolbox app ready!"))
+        .catch(error => console.error("Service Worker error:", error));
+}
+</script>
+</body>
+</html>
