@@ -1,6 +1,6 @@
 body {
     font-family: 'Times New Roman', Times, serif;
-    background-color: #080918;
+    background-color: #000000;
     color: rgb(255, 255, 255);
     margin: 0;
 }
@@ -10,12 +10,12 @@ body {
 .pswrd-gnrtr,
 .wrd-cntr,
 .bnry-cnvrtr {
-    background-color: rgb(31, 32, 32);
+    background-color: rgb(32, 32, 32);
     color: rgb(236, 236, 236);
     padding: 5px;
     margin: 20px;
     text-align: center;
-    border: 3px solid #001251;
+    border: 3px solid #143400;
     width: 139px;
     height: 150px;
     border-radius: 15px;
