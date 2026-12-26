@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "toolbox-v11";
+const CACHE_NAME = "toolbox-v12";
 
 const FILES = [
     "./",
@@ -9,6 +9,7 @@ const FILES = [
     "./manifest.json",
     "./icon.png",
     "./background.jpg"
+    "./basebackground.jpg"
 ];
 
 self.addEventListener("install", event => {
