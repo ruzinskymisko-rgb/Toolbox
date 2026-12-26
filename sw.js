@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "toolbox-v10";
+const CACHE_NAME = "toolbox-v11";
 
 const FILES = [
     "./",
