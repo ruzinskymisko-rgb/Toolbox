@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "toolbox-v13";
+const CACHE_NAME = "toolbox-v14";
 
 const FILES = [
     "./",
@@ -8,7 +8,7 @@ const FILES = [
     "./script.js",
     "./manifest.json",
     "./icon.png",
-    "./background.jpg"
+    "./background.jpg",
     "./basebackground.jpg"
 ];
 

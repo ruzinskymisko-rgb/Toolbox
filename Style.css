@@ -25,13 +25,14 @@ body {
     border-radius: 15px;
     font-size: 71%;
     display: flex;
-    justify-content: center;align-items: center;
+    justify-content: center;
+    align-items: center;
     box-sizing: border-box;
-     background-image: url("basebackground.jpg");
+
+    background-image: url("basebackground.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    background-attachment: fixed;
 }
 .toolbox {
     display: flex;
